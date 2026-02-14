@@ -1,5 +1,10 @@
-# 💫 About Me:
-🔐 Passionate about understanding how systems work—and how they can be secured.<br><br>I'm a recent Computer Science graduate from Sipna College with hands-on experience <br>building secure applications and exploring cybersecurity through practical projects. <br>My approach is simple: learn by building, then learn by breaking.<br><br>🛠️ What I've Built:<br>• Secure Student Complaint Portal with authentication, role-based access control, <br>  and protection against common vulnerabilities (SQL injection, XSS)<br>• Network monitoring tool in Python for detecting suspicious traffic patterns<br>• Academic management system with security-first design principles<br><br>🎯 Current Focus:<br>• Participating in CTF competitions (HackTheBox, TryHackMe)<br>• Building Python automation scripts for security tasks<br>• Studying for CompTIA Security+ certification<br>• Contributing to open-source security projects<br><br>💡 Technical Arsenal:<br>Python | Linux | Network Security | Threat Analysis | Security Testing | Backend Development<br><br>🚀 I'm seeking entry-level opportunities in Cybersecurity, Application Security, or <br>SOC roles where I can learn from experienced professionals and contribute to building <br>secure, resilient systems.<br><br>Let's connect if you're passionate about security, building things, or both!
+👋 Hi, I'm Chirag
+
+Aspiring Cybersecurity Professional with a foundation in Python, Backend Development, and Web Technologies.
+
+Previously built web-based projects, gaining hands-on experience in application development and system design.
+
+Currently strengthening my skills in Data Structures & Algorithms, networking basics, and security concepts with a focus on building secure and scalable systems.
 
 
 # 💻 Tech Stack:
